@@ -1,4 +1,4 @@
-Testimonials Grid Section
+Testimonials Grid Section(./preview.jpg)
 
 A clean, modern, and responsive testimonials grid built as part of a "Frontend Mentor" (https://www.frontendmentor.io/) challenge.
 
